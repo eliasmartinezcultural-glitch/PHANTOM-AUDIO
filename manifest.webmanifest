@@ -1,0 +1,11 @@
+{
+  "name": "PHANTOM AUDIO — LIVE CONTROL",
+  "short_name": "PHANTOM AUDIO",
+  "description": "Centro de operaciones para sonido en vivo.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16"
+}
